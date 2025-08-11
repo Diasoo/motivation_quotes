@@ -1,0 +1,2 @@
+art~=6.5
+termcolor~=3.1.0

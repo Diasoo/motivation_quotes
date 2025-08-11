@@ -1,7 +1,6 @@
 from source.motivation_quotes import MotivationQuote
 from source.quotes import quotes
 
-
 quote: MotivationQuote = MotivationQuote(quotes)
 
 run: str = "run"

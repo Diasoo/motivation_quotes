@@ -1,6 +1,8 @@
-from art import text2art
 from random import choice
+
+from art import text2art
 from termcolor import colored
+
 from source.colors import colors
 
 
@@ -9,7 +11,7 @@ class MotivationQuote:
         self.quotes: list[str] = quotes
         self.colors: list[str] = colors
 
-    def return_random_quote(self, font: str = "random", color:str = "random", space: int = 1) -> str:
+    def return_random_quote(self, font: str = "random", color: str = "random", space: int = 1) -> str:
         chosen_quote: str = choice(self.quotes)
         art_quote: str = text2art(chosen_quote, font, space=space)
         if color == "random":
